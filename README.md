@@ -103,5 +103,5 @@ europe-scientific-output-2026/
 ## Author / Yazar
 
 **Uygar** — Geomatics Engineering Student, Kocaeli University / Harita Mühendisliği Öğrencisi, Kocaeli Üniversitesi  
-* [Reddit (`u/Seperate_Working5961`)](https://www.reddit.com/user/Seperate_Working5961/)
+* [Reddit (`u/Separate_Working5961`)](https://www.reddit.com/user/Separate_Working5961/)
 * [Lemmy (`@General_Kenobi@lemmy.world`)](https://lemmy.world/u/General_Kenobi)
