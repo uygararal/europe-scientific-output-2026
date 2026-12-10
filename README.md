@@ -1,4 +1,4 @@
-# Scientific Research Output in Europe (2026) / Avrupa'da Bilimsel Araştırma Çıktısı (2026)
+# 📊 Scientific Research Output in Europe (2026) / Avrupa'da Bilimsel Araştırma Çıktısı (2026)
 
 [English](#english) | [Türkçe](#türkçe)
 
@@ -8,7 +8,7 @@
 
 A thematic cartography and spatial data visualization series analyzing **2026 scientific research output across European countries** using OpenAlex scholarly metadata and QGIS.
 
-### Maps Overview
+### 🗺️ Maps Overview
 
 #### 1. Total Scientific Publications (2026)
 Absolute volume of scholarly works published in 2026 by country.
@@ -25,7 +25,7 @@ Annual percentage change in research output compared to the previous year.
 
 ![Annual Change in Europe 2026](maps/EN/3_Annual_Change_EN.png)
 
-### Repository Structure
+### 📁 Repository Structure
 
 ```text
 europe-scientific-output-2026/
@@ -42,7 +42,7 @@ europe-scientific-output-2026/
 └── README.md
 ```
 
-### Data Sources & Methodology
+### 🛠️ Data Sources & Methodology
 
 * **Bibliometric Data:** Publication counts (2025–2026) retrieved via the [OpenAlex](https://openalex.org/) API (snapshot date: December 9, 2026).
 * **Administrative Boundaries:** [Natural Earth](https://www.naturalearthdata.com/) — [1:50m Admin 0 – Countries](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/) (`ne_50m_admin_0_countries`).
@@ -56,7 +56,7 @@ europe-scientific-output-2026/
 
 OpenAlex akademik yayın verileri ve QGIS kullanılarak **Avrupa ülkelerinin 2026 yılı bilimsel araştırma çıktısını** inceleyen tematik kartografya ve mekansal veri görselleştirme serisi.
 
-### Haritalara Genel Bakış
+### 🗺️ Haritalara Genel Bakış
 
 #### 1. Toplam Bilimsel Yayın Sayısı (2026)
 Ülkelere göre 2026 yılında yayımlanan toplam akademik çalışma miktarı.
@@ -73,7 +73,7 @@ Bir önceki yıla kıyasla bilimsel yayın üretimindeki yıllık yüzdelik değ
 
 ![Avrupa Yıllık Bilimsel Yayın Değişimi 2026](maps/TR/3_Yillik_Degisim_TR.png)
 
-### Depo Yapısı
+### 📁 Depo Yapısı
 
 ```text
 europe-scientific-output-2026/
@@ -90,7 +90,7 @@ europe-scientific-output-2026/
 └── README.md
 ```
 
-### Veri Kaynakları ve Metodoloji
+### 🛠️ Veri Kaynakları ve Metodoloji
 
 * **Bibliyometrik Veri:** 2025–2026 yayın sayıları [OpenAlex](https://openalex.org/) API üzerinden alınmıştır (veri çekim tarihi: 9 Aralık 2026).
 * **İdari Sınırlar:** [Natural Earth](https://www.naturalearthdata.com/) — [1:50m Admin 0 – Countries](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/) (`ne_50m_admin_0_countries`).
@@ -102,6 +102,10 @@ europe-scientific-output-2026/
 
 ## Author / Yazar
 
-**Uygar** — Geomatics Engineering Student, Kocaeli University / Harita Mühendisliği Öğrencisi, Kocaeli Üniversitesi  
-* [Reddit (`u/Separate_Working5961`)](https://www.reddit.com/user/Separate_Working5961/)
-* [Lemmy (`@General_Kenobi@lemmy.world`)](https://lemmy.world/u/General_Kenobi)
+**Uygar Aral** — Geomatics Engineering Student, Kocaeli University / Harita Mühendisliği Öğrencisi, Kocaeli Üniversitesi  
+
+* **Portfolio:** [uygararal.github.io](https://uygararal.github.io)
+* **Email:** [uygar.aral@proton.me](mailto:uygar.aral@proton.me)
+* **Bluesky:** [@uygararal.bsky.social](https://bsky.app/profile/uygararal.bsky.social)
+* **Reddit:** [u/Separate_Working5961](https://www.reddit.com/user/Separate_Working5961/)
+* **Lemmy:** [@General_Kenobi@lemmy.world](https://lemmy.world/u/General_Kenobi)
